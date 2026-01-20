@@ -1,17 +1,10 @@
 {
-  "watch_directory": "F:\\Downloads",
+  "watch_directory": "C:\\Users\\Al madina computer\\Downloads",
   "extract_to_same_folder": true,
   "custom_extract_directory": "",
   "delete_zip_after_extraction": false,
-  "supported_extensions": [
-    ".zip",
-    ".7z",
-    ".rar"
-  ],
+  "supported_extensions": [".zip", ".7z", ".rar"],
   "log_file": "unzipper.log",
   "create_subfolder_for_extraction": true,
-  "ignore_patterns": [
-    "*.tmp",
-    "*.part"
-  ]
+  "ignore_patterns": ["*.tmp", "*.part"]
 }

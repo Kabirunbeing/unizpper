@@ -4,7 +4,9 @@ Automatically extracts compressed files (ZIP, 7Z, RAR) from a monitored director
 
 ## ✨ Features
 
-- 🔍 **Real-time Monitoring**: Watches a directory for new archive files
+- 🔍 **Automatic Detection**: Instantly detects and extracts ZIP files as soon as they appear in your Downloads folder
+- ⚡ **Real-time Monitoring**: Watches a directory for new archive files and extracts them immediately
+- 🎯 **Startup Scan**: Automatically processes any existing archives when the program starts
 - 📦 **Multi-Format Support**: Handles ZIP, 7Z, and RAR archives
 - ⚙️ **Highly Configurable**: Easy JSON-based configuration
 - 🗑️ **Auto-Cleanup**: Optionally delete archives after extraction
@@ -51,6 +53,11 @@ python auto_unzipper.py
 ```
 
 The program will start monitoring your specified directory!
+
+**How it works:**
+- When you start the program, it scans for any existing ZIP files and extracts them
+- While running, it automatically detects any new ZIP files (like WhatsApp images) and extracts them immediately
+- No manual intervention needed - just download and it extracts!
 
 ## ⚙️ Configuration Options
 

@@ -15,13 +15,18 @@ QUICK START:
 2. RUN AutoUnzipper.exe
    - Double-click AutoUnzipper.exe
    - A window will open showing the program is running
+   - It will automatically extract any existing ZIP files in the folder
+   - Then it monitors for new ZIP files
 
 3. TEST IT
    - Download any ZIP file to your watch folder
    - It will automatically extract!
+   - Perfect for WhatsApp images and work files!
 
 4. STOP THE PROGRAM
    - Close the window or press Ctrl+C
+
+📱 FOR WHATSAPP IMAGES: See WHATSAPP_GUIDE.md for a detailed guide!
 
 
 CONFIGURATION OPTIONS:

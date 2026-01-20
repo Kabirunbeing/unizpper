@@ -14,3 +14,270 @@
 2026-01-19 20:05:01,399 - INFO - Delete after extraction: False
 2026-01-19 20:05:01,417 - INFO - ============================================================
 2026-01-19 20:05:01,421 - INFO - Scanning existing files in: F:\Downloads
+2026-01-19 20:36:24,533 - INFO - ============================================================
+2026-01-19 20:36:24,533 - INFO - Auto Unzipper Started
+2026-01-19 20:36:24,534 - INFO - ============================================================
+2026-01-19 20:36:24,534 - INFO - Watching directory: F:\Downloads
+2026-01-19 20:36:24,534 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-19 20:36:24,534 - INFO - Delete after extraction: False
+2026-01-19 20:36:24,557 - INFO - ============================================================
+2026-01-19 20:36:24,557 - INFO - Scanning existing files in: F:\Downloads
+2026-01-20 19:00:34,276 - INFO - ============================================================
+2026-01-20 19:00:34,277 - INFO - Auto Unzipper Started
+2026-01-20 19:00:34,278 - INFO - ============================================================
+2026-01-20 19:00:34,278 - INFO - Watching directory: F:\Downloads
+2026-01-20 19:00:34,278 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:00:34,279 - INFO - Delete after extraction: False
+2026-01-20 19:00:34,302 - INFO - ============================================================
+2026-01-20 19:00:34,303 - INFO - Scanning existing files in: F:\Downloads
+2026-01-20 19:08:25,998 - INFO - ============================================================
+2026-01-20 19:08:25,999 - INFO - Auto Unzipper Started
+2026-01-20 19:08:25,999 - INFO - ============================================================
+2026-01-20 19:08:25,999 - INFO - Watching directory: C:\Users\Al madina computer
+2026-01-20 19:08:25,999 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:08:26,000 - INFO - Delete after extraction: False
+2026-01-20 19:08:26,024 - INFO - ============================================================
+2026-01-20 19:08:26,027 - INFO - Scanning existing files in: C:\Users\Al madina computer
+2026-01-20 19:13:34,849 - INFO - ============================================================
+2026-01-20 19:13:34,850 - INFO - Auto Unzipper Started
+2026-01-20 19:13:34,850 - INFO - ============================================================
+2026-01-20 19:13:34,850 - INFO - Watching directory: C:\Users\Al madina computer\Downloads
+2026-01-20 19:13:34,851 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:13:34,851 - INFO - Delete after extraction: False
+2026-01-20 19:13:34,884 - INFO - ============================================================
+2026-01-20 19:13:34,885 - INFO - Scanning existing files in: C:\Users\Al madina computer\Downloads
+2026-01-20 19:13:34,901 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\apache-maven-3.9.11-bin.zip
+2026-01-20 19:13:34,902 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\apache-maven-3.9.11-bin.zip
+2026-01-20 19:13:37,909 - INFO - Extracting: C:\Users\Al madina computer\Downloads\apache-maven-3.9.11-bin.zip -> C:\Users\Al madina computer\Downloads\apache-maven-3.9.11-bin
+2026-01-20 19:13:38,952 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\Aqdas (1).rar
+2026-01-20 19:13:38,990 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\Aqdas (1).rar
+2026-01-20 19:13:42,227 - INFO - Extracting: C:\Users\Al madina computer\Downloads\Aqdas (1).rar -> C:\Users\Al madina computer\Downloads\Aqdas (1)
+2026-01-20 19:13:42,328 - ERROR - Error extracting RAR C:\Users\Al madina computer\Downloads\Aqdas (1).rar: Cannot find working tool
+2026-01-20 19:13:42,642 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\Aqdas.rar
+2026-01-20 19:13:42,648 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\Aqdas.rar
+2026-01-20 19:16:30,838 - INFO - ============================================================
+2026-01-20 19:16:30,838 - INFO - Auto Unzipper Started
+2026-01-20 19:16:30,839 - INFO - ============================================================
+2026-01-20 19:16:30,839 - INFO - Watching directory: C:\Users\Al madina computer\Downloads
+2026-01-20 19:16:30,839 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:16:30,839 - INFO - Delete after extraction: False
+2026-01-20 19:16:30,862 - INFO - ============================================================
+2026-01-20 19:16:30,863 - INFO - Scanning existing files in: C:\Users\Al madina computer\Downloads
+2026-01-20 19:16:30,873 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\apache-maven-3.9.11-bin.zip
+2026-01-20 19:16:30,874 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\apache-maven-3.9.11-bin.zip
+2026-01-20 19:16:33,876 - INFO - Extracting: C:\Users\Al madina computer\Downloads\apache-maven-3.9.11-bin.zip -> C:\Users\Al madina computer\Downloads\apache-maven-3.9.11-bin
+2026-01-20 19:16:34,445 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\Aqdas (1).rar
+2026-01-20 19:16:34,466 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\Aqdas (1).rar
+2026-01-20 19:16:37,523 - INFO - Extracting: C:\Users\Al madina computer\Downloads\Aqdas (1).rar -> C:\Users\Al madina computer\Downloads\Aqdas (1)
+2026-01-20 19:16:37,544 - ERROR - Error extracting RAR C:\Users\Al madina computer\Downloads\Aqdas (1).rar: Cannot find working tool
+2026-01-20 19:16:37,566 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\Aqdas.rar
+2026-01-20 19:16:37,567 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\Aqdas.rar
+2026-01-20 19:16:40,570 - INFO - Extracting: C:\Users\Al madina computer\Downloads\Aqdas.rar -> C:\Users\Al madina computer\Downloads\Aqdas
+2026-01-20 19:16:40,613 - ERROR - Error extracting RAR C:\Users\Al madina computer\Downloads\Aqdas.rar: Cannot find working tool
+2026-01-20 19:16:40,629 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\contact-scraper-extension.zip
+2026-01-20 19:16:40,629 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\contact-scraper-extension.zip
+2026-01-20 19:16:43,632 - INFO - Extracting: C:\Users\Al madina computer\Downloads\contact-scraper-extension.zip -> C:\Users\Al madina computer\Downloads\contact-scraper-extension
+2026-01-20 19:16:43,774 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\contact_scraper_fixed.zip
+2026-01-20 19:16:43,775 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\contact_scraper_fixed.zip
+2026-01-20 19:16:46,779 - INFO - Extracting: C:\Users\Al madina computer\Downloads\contact_scraper_fixed.zip -> C:\Users\Al madina computer\Downloads\contact_scraper_fixed
+2026-01-20 19:16:46,895 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\crucial_one_239ef2cd4c4cca7d9368_20250715201423_archive (1).zip
+2026-01-20 19:16:46,896 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\crucial_one_239ef2cd4c4cca7d9368_20250715201423_archive (1).zip
+2026-01-20 19:16:49,904 - INFO - Extracting: C:\Users\Al madina computer\Downloads\crucial_one_239ef2cd4c4cca7d9368_20250715201423_archive (1).zip -> C:\Users\Al madina computer\Downloads\crucial_one_239ef2cd4c4cca7d9368_20250715201423_archive (1)
+2026-01-20 19:18:20,249 - INFO - ============================================================
+2026-01-20 19:18:20,250 - INFO - Auto Unzipper Started
+2026-01-20 19:18:20,250 - INFO - ============================================================
+2026-01-20 19:18:20,250 - INFO - Watching directory: C:\Users\Al madina computer\Downloads
+2026-01-20 19:18:20,251 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:18:20,251 - INFO - Delete after extraction: False
+2026-01-20 19:18:20,280 - INFO - ============================================================
+2026-01-20 19:18:20,281 - INFO - Scanning existing files in: C:\Users\Al madina computer\Downloads
+2026-01-20 19:18:20,291 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\apache-maven-3.9.11-bin.zip
+2026-01-20 19:18:20,291 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\apache-maven-3.9.11-bin.zip
+2026-01-20 19:19:26,623 - INFO - ============================================================
+2026-01-20 19:19:26,624 - INFO - Auto Unzipper Started
+2026-01-20 19:19:26,624 - INFO - ============================================================
+2026-01-20 19:19:26,624 - INFO - Watching directory: C:\Users\Al madina computer\Downloads
+2026-01-20 19:19:26,624 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:19:26,625 - INFO - Delete after extraction: False
+2026-01-20 19:19:26,648 - INFO - ============================================================
+2026-01-20 19:19:26,649 - INFO - Scanning existing files in: C:\Users\Al madina computer\Downloads
+2026-01-20 19:19:26,657 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\apache-maven-3.9.11-bin.zip
+2026-01-20 19:19:26,658 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\apache-maven-3.9.11-bin.zip
+2026-01-20 19:19:29,661 - INFO - Extracting: C:\Users\Al madina computer\Downloads\apache-maven-3.9.11-bin.zip -> C:\Users\Al madina computer\Downloads\apache-maven-3.9.11-bin
+2026-01-20 19:19:30,014 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\Aqdas (1).rar
+2026-01-20 19:19:30,028 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\Aqdas (1).rar
+2026-01-20 19:19:33,132 - INFO - Extracting: C:\Users\Al madina computer\Downloads\Aqdas (1).rar -> C:\Users\Al madina computer\Downloads\Aqdas (1)
+2026-01-20 19:19:33,154 - ERROR - Error extracting RAR C:\Users\Al madina computer\Downloads\Aqdas (1).rar: Cannot find working tool
+2026-01-20 19:19:33,177 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\Aqdas.rar
+2026-01-20 19:19:33,177 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\Aqdas.rar
+2026-01-20 19:19:36,181 - INFO - Extracting: C:\Users\Al madina computer\Downloads\Aqdas.rar -> C:\Users\Al madina computer\Downloads\Aqdas
+2026-01-20 19:19:36,200 - ERROR - Error extracting RAR C:\Users\Al madina computer\Downloads\Aqdas.rar: Cannot find working tool
+2026-01-20 19:19:36,211 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\contact-scraper-extension.zip
+2026-01-20 19:19:36,211 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\contact-scraper-extension.zip
+2026-01-20 19:19:39,214 - INFO - Extracting: C:\Users\Al madina computer\Downloads\contact-scraper-extension.zip -> C:\Users\Al madina computer\Downloads\contact-scraper-extension
+2026-01-20 19:19:39,284 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\contact_scraper_fixed.zip
+2026-01-20 19:19:39,285 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\contact_scraper_fixed.zip
+2026-01-20 19:19:42,289 - INFO - Extracting: C:\Users\Al madina computer\Downloads\contact_scraper_fixed.zip -> C:\Users\Al madina computer\Downloads\contact_scraper_fixed
+2026-01-20 19:19:42,312 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\crucial_one_239ef2cd4c4cca7d9368_20250715201423_archive (1).zip
+2026-01-20 19:19:42,313 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\crucial_one_239ef2cd4c4cca7d9368_20250715201423_archive (1).zip
+2026-01-20 19:23:45,986 - INFO - ============================================================
+2026-01-20 19:23:45,986 - INFO - Auto Unzipper Started
+2026-01-20 19:23:45,987 - INFO - ============================================================
+2026-01-20 19:23:45,987 - INFO - Watching directory: C:\Users\Al madina computer\Downloads
+2026-01-20 19:23:45,987 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:23:45,988 - INFO - Delete after extraction: False
+2026-01-20 19:23:46,010 - INFO - ============================================================
+2026-01-20 19:23:46,011 - INFO - Scanning existing files in: C:\Users\Al madina computer\Downloads
+2026-01-20 19:25:59,681 - INFO - ============================================================
+2026-01-20 19:25:59,681 - INFO - Auto Unzipper Started
+2026-01-20 19:25:59,682 - INFO - ============================================================
+2026-01-20 19:25:59,682 - INFO - Watching directory: C:\Users\Al madina computer\Downloads
+2026-01-20 19:25:59,682 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:25:59,682 - INFO - Delete after extraction: False
+2026-01-20 19:25:59,706 - INFO - ============================================================
+2026-01-20 19:25:59,707 - INFO - Scanning existing files in: C:\Users\Al madina computer\Downloads
+2026-01-20 19:25:59,708 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\Faizan's portfolio.rar
+2026-01-20 19:25:59,708 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\Faizan's portfolio.rar
+2026-01-20 19:26:02,713 - INFO - Extracting: C:\Users\Al madina computer\Downloads\Faizan's portfolio.rar -> C:\Users\Al madina computer\Downloads\Faizan's portfolio
+2026-01-20 19:26:02,736 - ERROR - Error extracting RAR C:\Users\Al madina computer\Downloads\Faizan's portfolio.rar: Cannot find working tool
+2026-01-20 19:28:21,822 - INFO - ============================================================
+2026-01-20 19:28:21,822 - INFO - Auto Unzipper Started
+2026-01-20 19:28:21,823 - INFO - ============================================================
+2026-01-20 19:28:21,823 - INFO - Watching directory: C:\Users\Al madina computer\Downloads
+2026-01-20 19:28:21,823 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:28:21,823 - INFO - Delete after extraction: False
+2026-01-20 19:28:21,847 - INFO - ============================================================
+2026-01-20 19:28:21,848 - INFO - Scanning existing files in: C:\Users\Al madina computer\Downloads
+2026-01-20 19:28:42,556 - INFO - New archive detected: C:\Users\Al madina computer\Downloads\Faizan's portfolio - Copy.rar
+2026-01-20 19:28:43,057 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\Faizan's portfolio - Copy.rar
+2026-01-20 19:28:46,061 - INFO - Extracting: C:\Users\Al madina computer\Downloads\Faizan's portfolio - Copy.rar -> C:\Users\Al madina computer\Downloads\Faizan's portfolio - Copy
+2026-01-20 19:28:46,099 - ERROR - Error extracting RAR C:\Users\Al madina computer\Downloads\Faizan's portfolio - Copy.rar: Cannot find working tool
+2026-01-20 19:31:25,123 - INFO - ============================================================
+2026-01-20 19:31:25,123 - INFO - Auto Unzipper Started
+2026-01-20 19:31:25,124 - INFO - ============================================================
+2026-01-20 19:31:25,124 - INFO - Watching directory: C:\Users\Al madina computer\Downloads
+2026-01-20 19:31:25,124 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:31:25,124 - INFO - Delete after extraction: False
+2026-01-20 19:31:25,143 - INFO - ============================================================
+2026-01-20 19:31:25,144 - INFO - Scanning existing files in: C:\Users\Al madina computer\Downloads
+2026-01-20 19:31:25,145 - INFO - Found existing archive: C:\Users\Al madina computer\Downloads\Faizan's portfolio.rar
+2026-01-20 19:31:25,145 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\Faizan's portfolio.rar
+2026-01-20 19:31:28,195 - INFO - Extracting: C:\Users\Al madina computer\Downloads\Faizan's portfolio.rar -> C:\Users\Al madina computer\Downloads\Faizan's portfolio
+2026-01-20 19:31:28,242 - ERROR - Error extracting RAR C:\Users\Al madina computer\Downloads\Faizan's portfolio.rar: Cannot find working tool
+2026-01-20 19:33:59,657 - INFO - ============================================================
+2026-01-20 19:33:59,657 - INFO - Auto Unzipper Started
+2026-01-20 19:33:59,657 - INFO - ============================================================
+2026-01-20 19:33:59,658 - INFO - Watching directory: C:\Users\Al madina computer\Downloads
+2026-01-20 19:33:59,658 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:33:59,658 - INFO - Delete after extraction: False
+2026-01-20 19:33:59,681 - INFO - ============================================================
+2026-01-20 19:33:59,682 - INFO - Scanning existing files in: C:\Users\Al madina computer\Downloads
+2026-01-20 19:40:02,331 - INFO - ============================================================
+2026-01-20 19:40:02,332 - INFO - Auto Unzipper Started
+2026-01-20 19:40:02,332 - INFO - ============================================================
+2026-01-20 19:40:02,332 - INFO - Watching directory: F:\Downloads
+2026-01-20 19:40:02,333 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:40:02,333 - INFO - Delete after extraction: False
+2026-01-20 19:40:02,357 - INFO - ============================================================
+2026-01-20 19:40:02,358 - INFO - Scanning existing files in: F:\Downloads
+2026-01-20 19:40:02,377 - INFO - Waiting for new archive files...
+2026-01-20 19:40:02,378 - INFO - ============================================================
+2026-01-20 19:41:45,003 - INFO - ============================================================
+2026-01-20 19:41:45,004 - INFO - Auto Unzipper Started
+2026-01-20 19:41:45,004 - INFO - ============================================================
+2026-01-20 19:41:45,004 - INFO - Watching directory: F:\Downloads
+2026-01-20 19:41:45,005 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:41:45,005 - INFO - Delete after extraction: False
+2026-01-20 19:41:45,034 - INFO - ============================================================
+2026-01-20 19:41:45,034 - INFO - Scanning existing files in: F:\Downloads
+2026-01-20 19:41:45,054 - INFO - Waiting for new archive files...
+2026-01-20 19:41:45,054 - INFO - ============================================================
+2026-01-20 19:44:29,715 - INFO - ============================================================
+2026-01-20 19:44:29,716 - INFO - Auto Unzipper Started
+2026-01-20 19:44:29,716 - INFO - ============================================================
+2026-01-20 19:44:29,716 - INFO - Watching directory: C:\Users\Al madina computer\Downloads
+2026-01-20 19:44:29,717 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:44:29,717 - INFO - Delete after extraction: False
+2026-01-20 19:44:29,742 - INFO - ============================================================
+2026-01-20 19:44:29,742 - INFO - Scanning existing files in: C:\Users\Al madina computer\Downloads
+2026-01-20 19:44:29,744 - INFO - Tracking existing archive (will not extract): C:\Users\Al madina computer\Downloads\Faizan's portfolio.rar
+2026-01-20 19:44:29,762 - INFO - Waiting for new archive files...
+2026-01-20 19:44:29,763 - INFO - ============================================================
+2026-01-20 19:44:39,415 - INFO - [EVENT] File created: C:\Users\Al madina computer\Downloads\286eae7f-ac3d-48ac-b98d-732800e95212.tmp
+2026-01-20 19:46:29,979 - INFO - ============================================================
+2026-01-20 19:46:29,979 - INFO - Auto Unzipper Started
+2026-01-20 19:46:29,979 - INFO - ============================================================
+2026-01-20 19:46:29,980 - INFO - Watching directory: C:\Users\Al madina computer\Downloads
+2026-01-20 19:46:29,980 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:46:29,980 - INFO - Delete after extraction: False
+2026-01-20 19:46:30,003 - INFO - ============================================================
+2026-01-20 19:46:30,004 - INFO - Scanning existing files in: C:\Users\Al madina computer\Downloads
+2026-01-20 19:46:30,005 - INFO - Tracking existing archive (will not extract): C:\Users\Al madina computer\Downloads\Faizan's portfolio.rar
+2026-01-20 19:46:30,024 - INFO - Waiting for new archive files...
+2026-01-20 19:46:30,025 - INFO - ============================================================
+2026-01-20 19:46:39,241 - INFO - [EVENT] File created: C:\Users\Al madina computer\Downloads\Faizan's portfolio - Copy.rar
+2026-01-20 19:46:39,756 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\Faizan's portfolio - Copy.rar
+2026-01-20 19:46:42,760 - INFO - Extracting: C:\Users\Al madina computer\Downloads\Faizan's portfolio - Copy.rar -> C:\Users\Al madina computer\Downloads\Faizan's portfolio - Copy
+2026-01-20 19:46:42,792 - ERROR - Error extracting RAR C:\Users\Al madina computer\Downloads\Faizan's portfolio - Copy.rar: Cannot find working tool
+2026-01-20 19:46:49,869 - INFO - [EVENT] File created: C:\Users\Al madina computer\Downloads\971e58d3-4a59-4fb6-8207-236a55d19fd8.tmp
+2026-01-20 19:53:47,335 - INFO - ============================================================
+2026-01-20 19:53:47,336 - INFO - Auto Unzipper Started
+2026-01-20 19:53:47,336 - INFO - ============================================================
+2026-01-20 19:53:47,336 - INFO - Watching directory: C:\Users\Al madina computer\Downloads
+2026-01-20 19:53:47,336 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:53:47,337 - INFO - Delete after extraction: False
+2026-01-20 19:53:47,362 - INFO - ============================================================
+2026-01-20 19:53:47,363 - INFO - Scanning existing files in: C:\Users\Al madina computer\Downloads
+2026-01-20 19:53:47,384 - INFO - Waiting for new archive files...
+2026-01-20 19:53:47,387 - INFO - ============================================================
+2026-01-20 19:53:55,019 - INFO - [EVENT] File created: C:\Users\Al madina computer\Downloads\afb577f3-43ce-444c-8a07-860edffbdb58.tmp
+2026-01-20 19:53:55,747 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\testing.zip
+2026-01-20 19:53:58,751 - INFO - Extracting: C:\Users\Al madina computer\Downloads\testing.zip -> C:\Users\Al madina computer\Downloads\testing
+2026-01-20 19:53:58,762 - INFO - [EVENT] Archive file modified (possible download completion): C:\Users\Al madina computer\Downloads\testing.zip
+2026-01-20 19:54:00,763 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\testing.zip
+2026-01-20 19:54:03,765 - INFO - Extracting: C:\Users\Al madina computer\Downloads\testing.zip -> C:\Users\Al madina computer\Downloads\testing
+2026-01-20 19:54:38,540 - INFO - [EVENT] File created: C:\Users\Al madina computer\Downloads\testing - Copy.zip
+2026-01-20 19:54:39,053 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\testing - Copy.zip
+2026-01-20 19:54:42,056 - INFO - Extracting: C:\Users\Al madina computer\Downloads\testing - Copy.zip -> C:\Users\Al madina computer\Downloads\testing - Copy
+2026-01-20 19:54:45,879 - INFO - [EVENT] File created: C:\Users\Al madina computer\Downloads\c9f6d1dc-3d64-4250-a3e9-55b5b8f498a1.tmp
+2026-01-20 19:54:46,715 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\testing (1).zip
+2026-01-20 19:54:50,087 - INFO - Extracting: C:\Users\Al madina computer\Downloads\testing (1).zip -> C:\Users\Al madina computer\Downloads\testing (1)
+2026-01-20 19:54:50,143 - INFO - [EVENT] Archive file modified (possible download completion): C:\Users\Al madina computer\Downloads\testing (1).zip
+2026-01-20 19:54:52,145 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\testing (1).zip
+2026-01-20 19:54:55,149 - INFO - Extracting: C:\Users\Al madina computer\Downloads\testing (1).zip -> C:\Users\Al madina computer\Downloads\testing (1)
+2026-01-20 19:54:55,165 - INFO - [EVENT] File created: C:\Users\Al madina computer\Downloads\b71aa479-dc69-48cd-a159-656a2e040148.tmp
+2026-01-20 19:54:55,174 - INFO - [EVENT] File created: C:\Users\Al madina computer\Downloads\81934491-75c9-4629-864e-82f4e0532260.tmp
+2026-01-20 19:54:55,186 - INFO - [EVENT] File created: C:\Users\Al madina computer\Downloads\54394647-65c7-48cb-b495-c65cc3e9ca02.tmp
+2026-01-20 19:54:55,200 - INFO - [EVENT] File created: C:\Users\Al madina computer\Downloads\63135e6a-257e-4032-8416-a341a15a3a02.tmp
+2026-01-20 19:54:55,213 - INFO - [EVENT] Archive file modified (possible download completion): C:\Users\Al madina computer\Downloads\testing (1).zip
+2026-01-20 19:54:57,214 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\testing (1).zip
+2026-01-20 19:55:00,216 - INFO - Extracting: C:\Users\Al madina computer\Downloads\testing (1).zip -> C:\Users\Al madina computer\Downloads\testing (1)
+2026-01-20 19:55:00,226 - INFO - [EVENT] File created: C:\Users\Al madina computer\Downloads\45486948-145e-4039-9088-877a78847c15.tmp
+2026-01-20 19:55:00,757 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\testing (2).zip
+2026-01-20 19:55:03,760 - INFO - Extracting: C:\Users\Al madina computer\Downloads\testing (2).zip -> C:\Users\Al madina computer\Downloads\testing (2)
+2026-01-20 19:55:04,298 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\testing (3).zip
+2026-01-20 19:55:07,302 - INFO - Extracting: C:\Users\Al madina computer\Downloads\testing (3).zip -> C:\Users\Al madina computer\Downloads\testing (3)
+2026-01-20 19:55:07,833 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\testing (4).zip
+2026-01-20 19:55:10,838 - INFO - Extracting: C:\Users\Al madina computer\Downloads\testing (4).zip -> C:\Users\Al madina computer\Downloads\testing (4)
+2026-01-20 19:55:11,373 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\testing (5).zip
+2026-01-20 19:55:14,376 - INFO - Extracting: C:\Users\Al madina computer\Downloads\testing (5).zip -> C:\Users\Al madina computer\Downloads\testing (5)
+2026-01-20 19:55:14,911 - INFO - Waiting for file to be ready: C:\Users\Al madina computer\Downloads\testing (6).zip
+2026-01-20 19:55:17,926 - INFO - Extracting: C:\Users\Al madina computer\Downloads\testing (6).zip -> C:\Users\Al madina computer\Downloads\testing (6)
+2026-01-20 19:56:45,701 - INFO - ============================================================
+2026-01-20 19:56:45,701 - INFO - Auto Unzipper Started
+2026-01-20 19:56:45,702 - INFO - ============================================================
+2026-01-20 19:56:45,702 - INFO - Watching directory: C:\Users\Al madina computer\Downloads
+2026-01-20 19:56:45,702 - INFO - Supported formats: ['.zip', '.7z', '.rar']
+2026-01-20 19:56:45,702 - INFO - Delete after extraction: False
+2026-01-20 19:56:45,728 - INFO - ============================================================
+2026-01-20 19:56:45,729 - INFO - Scanning existing files in: C:\Users\Al madina computer\Downloads
+2026-01-20 19:56:45,730 - INFO - Tracking existing archive (will not extract): C:\Users\Al madina computer\Downloads\testing (1).zip
+2026-01-20 19:56:45,731 - INFO - Tracking existing archive (will not extract): C:\Users\Al madina computer\Downloads\testing (2).zip
+2026-01-20 19:56:45,732 - INFO - Tracking existing archive (will not extract): C:\Users\Al madina computer\Downloads\testing (3).zip
+2026-01-20 19:56:45,732 - INFO - Tracking existing archive (will not extract): C:\Users\Al madina computer\Downloads\testing (4).zip
+2026-01-20 19:56:45,733 - INFO - Tracking existing archive (will not extract): C:\Users\Al madina computer\Downloads\testing (5).zip
+2026-01-20 19:56:45,734 - INFO - Tracking existing archive (will not extract): C:\Users\Al madina computer\Downloads\testing (6).zip
+2026-01-20 19:56:45,735 - INFO - Tracking existing archive (will not extract): C:\Users\Al madina computer\Downloads\testing - Copy.zip
+2026-01-20 19:56:45,736 - INFO - Tracking existing archive (will not extract): C:\Users\Al madina computer\Downloads\testing.zip
+2026-01-20 19:56:45,757 - INFO - Waiting for new archive files...
+2026-01-20 19:56:45,758 - INFO - ============================================================

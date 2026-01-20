@@ -59,6 +59,7 @@ class ArchiveExtractor:
     def __init__(self, config):
         self.config = config
         self.processing_files = set()  # Track files being processed
+        self.existing_files = set()  # Track files that existed before app started
         
     def is_archive(self, file_path):
         """Check if file is a supported archive"""
@@ -170,6 +171,11 @@ class ArchiveExtractor:
     def extract_archive(self, archive_path):
         """Main extraction method that handles all archive types"""
         
+        # Check if this is an existing file (don't extract)
+        if archive_path in self.existing_files:
+            logging.info(f"Skipping existing file: {archive_path}")
+            return
+        
         # Check if already processing this file
         if archive_path in self.processing_files:
             logging.info(f"Already processing: {archive_path}")
@@ -248,18 +254,57 @@ class ArchiveEventHandler(FileSystemEventHandler):
             return
         
         file_path = event.src_path
+        logging.info(f"[EVENT] File created: {file_path}")
         
         # Check if it's an archive file
         if self.extractor.is_archive(file_path):
-            logging.info(f"New archive detected: {file_path}")
+            logging.info(f"🎯 New archive detected: {file_path}")
             # Small delay to ensure file is created
             time.sleep(0.5)
             self.extractor.extract_archive(file_path)
+        else:
+            logging.debug(f"Not an archive file: {file_path}")
+    
+    def on_moved(self, event):
+        """Called when a file is moved/renamed (browser downloads)"""
+        if event.is_directory:
+            return
+        
+        # Browser downloads often create temp files and rename them when done
+        file_path = event.dest_path
+        logging.info(f"[EVENT] File moved/renamed: {event.src_path} → {file_path}")
+        
+        # Check if it's an archive file
+        if self.extractor.is_archive(file_path):
+            logging.info(f"🎯 New archive detected (renamed/moved): {file_path}")
+            # Small delay to ensure file is ready
+            time.sleep(0.5)
+            self.extractor.extract_archive(file_path)
+        else:
+            logging.debug(f"Not an archive file: {file_path}")
     
     def on_modified(self, event):
-        """Called when a file is modified (useful for large downloads)"""
-        # We mainly rely on on_created, but this can catch some edge cases
-        pass
+        """Called when a file is modified (catches some download completions)"""
+        if event.is_directory:
+            return
+        
+        file_path = event.src_path
+        
+        # Only process archive files and avoid repeated processing
+        if self.extractor.is_archive(file_path):
+            # Check if this file was recently created (within last 10 seconds)
+            # This helps catch downloads that complete via modification instead of move
+            try:
+                file_age = time.time() - os.path.getmtime(file_path)
+                if file_age < 10 and file_path not in self.extractor.processing_files:
+                    # Check if file is not in existing files list
+                    if file_path not in self.extractor.existing_files:
+                        logging.info(f"[EVENT] Archive file modified (possible download completion): {file_path}")
+                        # Give it extra time to ensure download is complete
+                        time.sleep(2)
+                        self.extractor.extract_archive(file_path)
+            except (OSError, FileNotFoundError):
+                pass
 
 
 class AutoUnzipper:
@@ -298,9 +343,9 @@ class AutoUnzipper:
             file_path = os.path.join(watch_dir, file_name)
             
             if os.path.isfile(file_path) and self.extractor.is_archive(file_path):
-                logging.info(f"Found existing archive: {file_path}")
-                # Optional: uncomment to extract existing files on startup
-                # self.extractor.extract_archive(file_path)
+                # Track existing files to skip them
+                self.extractor.existing_files.add(file_path)
+                logging.info(f"Tracking existing archive (will not extract): {file_path}")
     
     def start(self):
         """Start monitoring the directory"""
@@ -332,6 +377,10 @@ class AutoUnzipper:
         self.observer.schedule(event_handler, watch_dir, recursive=False)
         self.observer.start()
         
+        logging.info("✓ File system monitoring is ACTIVE")
+        logging.info("Waiting for new archive files...")
+        logging.info("=" * 60)
+        
         try:
             while True:
                 time.sleep(1)
@@ -349,6 +398,8 @@ def main():
     ╔═══════════════════════════════════════════════════════════╗
     ║                    AUTO UNZIPPER v1.0                     ║
     ║           Automatic Archive Extraction Service            ║
+    ║                                                           ║
+    ║                   ✨ Built by Kabeer Ahmad ✨              ║
     ╚═══════════════════════════════════════════════════════════╝
     """)
     
